@@ -1,0 +1,189 @@
+{
+  "model_name": "Atimbang1.0",
+  "unique_examples": 34108,
+  "languages": [
+    "ar",
+    "bn",
+    "cs",
+    "da",
+    "de",
+    "el",
+    "en",
+    "es",
+    "fi",
+    "fr",
+    "go",
+    "he",
+    "hi",
+    "hu",
+    "id",
+    "it",
+    "ja",
+    "javascript",
+    "ko",
+    "ms",
+    "nl",
+    "no",
+    "pl",
+    "pt",
+    "python",
+    "ro",
+    "ru",
+    "sql",
+    "sv",
+    "th",
+    "tr",
+    "typescript",
+    "uk",
+    "vi",
+    "zh"
+  ],
+  "labels": [
+    "calculator",
+    "calendar",
+    "email",
+    "music",
+    "no_tool",
+    "reminder",
+    "summarization",
+    "translation",
+    "weather",
+    "web_search"
+  ],
+  "split": {
+    "train": 23875,
+    "validation": 5116,
+    "test": 5117
+  },
+  "configs": [
+    {
+      "name": "config_1",
+      "validation_accuracy": 0.9482,
+      "test_accuracy": 0.9582,
+      "test_macro_f1": 0.9584,
+      "fresh_english_accuracy": 0.9,
+      "ensemble_weights": [
+        0.3,
+        0.55,
+        0.15
+      ]
+    },
+    {
+      "name": "config_2",
+      "validation_accuracy": 0.9525,
+      "test_accuracy": 0.9597,
+      "test_macro_f1": 0.96,
+      "fresh_english_accuracy": 0.9,
+      "ensemble_weights": [
+        0.3,
+        0.5,
+        0.2
+      ]
+    },
+    {
+      "name": "config_3",
+      "validation_accuracy": 0.9527,
+      "test_accuracy": 0.9603,
+      "test_macro_f1": 0.9605,
+      "fresh_english_accuracy": 0.9333,
+      "ensemble_weights": [
+        0.3,
+        0.6,
+        0.1
+      ]
+    },
+    {
+      "name": "config_4",
+      "validation_accuracy": 0.9511,
+      "test_accuracy": 0.9564,
+      "test_macro_f1": 0.9567,
+      "fresh_english_accuracy": 0.9333,
+      "ensemble_weights": [
+        0.35,
+        0.45,
+        0.2
+      ]
+    }
+  ],
+  "chosen_config": "config_3",
+  "weakest_languages_test": [
+    [
+      "ja",
+      0.9133
+    ],
+    [
+      "ar",
+      0.9133
+    ],
+    [
+      "hi",
+      0.92
+    ],
+    [
+      "bn",
+      0.9267
+    ],
+    [
+      "cs",
+      0.9267
+    ]
+  ],
+  "weakest_labels_test": [
+    [
+      "no_tool",
+      0.9067
+    ],
+    [
+      "web_search",
+      0.9276
+    ],
+    [
+      "calendar",
+      0.945
+    ]
+  ],
+  "final_model_trained_on": "100% of the unique examples",
+  "model_size_mb": 12.45,
+  "median_latency_ms_cpu": 18.21,
+  "note": "Test and fresh numbers come from the model trained on the 70% train split; the shipped bundle is trained on 100% of the data with the same recipe.",
+  "test_accuracy": 0.9603,
+  "test_macro_f1": 0.9605,
+  "fresh_english_accuracy": 0.9333,
+  "language_test_accuracy": {
+    "ar": 0.9133,
+    "bn": 0.9267,
+    "cs": 0.9267,
+    "da": 0.9867,
+    "de": 0.96,
+    "el": 0.98,
+    "en": 0.98,
+    "es": 0.9533,
+    "fi": 0.9467,
+    "fr": 0.9467,
+    "go": 1.0,
+    "he": 0.96,
+    "hi": 0.92,
+    "hu": 0.9333,
+    "id": 0.98,
+    "it": 0.9467,
+    "ja": 0.9133,
+    "javascript": 1.0,
+    "ko": 0.9667,
+    "ms": 0.9867,
+    "nl": 0.96,
+    "no": 0.9866,
+    "pl": 0.9467,
+    "pt": 0.9799,
+    "python": 0.9933,
+    "ro": 0.9467,
+    "ru": 0.9667,
+    "sql": 0.9867,
+    "sv": 0.9933,
+    "th": 0.94,
+    "tr": 0.9533,
+    "typescript": 1.0,
+    "uk": 0.9667,
+    "vi": 0.9533,
+    "zh": 0.9467
+  }
+}
